@@ -6,6 +6,10 @@
 
 FakeLocation Tool 是一款 Android 虚拟定位工具，适用于需要模拟位置的场景，例如远程打卡。通过配套微信小程序获取金币后，可以在软件中消耗金币使用虚拟定位功能。
 
+### 新版定位助手
+
+新版定位助手新增 **WiFi 和基站数据**支持，并采用自研的数据提供协议。配合已安装 LSPatch 并启用定位 Hook 的软件使用，可实现更加稳定的定位效果。
+
 ### 下载
 
 - [GitHub Releases](https://github.com/juefei95/FakeLocation-Tool/releases)：查看已发布的安装包和版本说明。
@@ -30,6 +34,10 @@ FakeLocation Tool 是一款 Android 虚拟定位工具，适用于需要模拟�
 ## English
 
 FakeLocation Tool is an Android app for simulating device location in scenarios such as remote attendance check-ins. Use the companion WeChat Mini Program to obtain coins, then spend them in the app to use virtual location features.
+
+### Updated location assistant
+
+The updated location assistant adds support for **WiFi and cell tower data** and uses an in-house data delivery protocol. Used with companion software configured with LSPatch and location hooks, it can provide more stable positioning.
 
 ### Download
 
